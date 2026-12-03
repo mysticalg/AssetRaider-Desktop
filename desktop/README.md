@@ -71,3 +71,5 @@ Get-Content C:\Temp\AssetRaiderTest\self-test.json
 The self-test plays a quiet three-second tone and captures this process's real Windows audio output. It checks audible WAV data, duration, stable names, resume, and partial-file rejection. `--launch-check C:\Temp\AssetRaiderCheck` checks manual login arguments, structured browser data conversion, and migration of completed tracks without playing sound. Neither check verifies a signed-in site recording.
 
 Dependencies: [NAudio](https://github.com/naudio/NAudio) (MIT), [Microsoft Playwright .NET](https://github.com/microsoft/playwright-dotnet) (MIT, with the Apache-2.0 Playwright driver), [SkiaSharp](https://github.com/mono/SkiaSharp) (MIT, for artwork thumbnails), Microsoft .NET runtime. Licenses are included in `licenses` and `.playwright`. NAudio's [process-loopback documentation](https://github.com/naudio/NAudio/blob/main/Docs/WasapiRecorder.md) describes the Windows recording API used here. The app does not intercept encrypted media segments or license keys.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
