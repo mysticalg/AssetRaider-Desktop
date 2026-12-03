@@ -11,3 +11,5 @@ ffmpeg -f lavfi -i 'sine=frequency=440:duration=4:sample_rate=44100' -ac 2 -c:a 
 The Chrome test deliberately plays a detached HTMLAudioElement from a blob URL, as Suno does. The measured stream average may include headers/container overhead (about 97.9 kbps for this short fixture), so the app labels it with `~`; it does not claim an exact encoder bitrate. The fixture must still report MP3, 44,100 Hz and stereo rather than the recorder's 48,000 Hz output format.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
