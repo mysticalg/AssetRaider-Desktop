@@ -92,3 +92,5 @@ During recording, the source-quality readout shows the codec, approximate stream
 Measurements are saved in the existing completed-track history. Older recordings without source metadata show unknown when skipped. Library scanning does not play every track to probe its quality. Stream URLs are not saved. Validation includes isolated Chrome playback of a generated 96 kbps / 44.1 kHz MP3, source-player matching, metadata changes and history preservation.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
