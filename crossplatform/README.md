@@ -71,3 +71,5 @@ bash scripts/build-unix.sh linux-x64  # on Linux x86-64
 ```
 
 `AssetRaider --launch-check <folder>` validates shared data handling and starts the bundled Playwright driver without opening Chrome. `AssetRaider --audio-check <folder>` on Linux records a three-second test tone through its dedicated sink and checks audible PCM WAV output. It never uses a microphone. The macOS helper's `--check` only checks that the helper can launch and link its frameworks; it does not capture audio.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
