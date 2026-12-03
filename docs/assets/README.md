@@ -19,3 +19,5 @@ Use case: stylized-concept. Asset type: portrait album artwork for a clearly lab
 `screenshots/windows-list.jpg`, `screenshots/windows-grid.jpg` and `screenshots/windows-prompt.jpg` are unedited captures of the real Windows 0.3.9 app and its prompt dialog. An isolated presentation harness supplied five synthetic demo tracks, dates, prompts and generated artwork. No sign-in, private library, playback or recording session appears in these screenshots. The source quality placeholder is not a measured bitrate.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
