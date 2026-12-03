@@ -90,3 +90,5 @@ MIT — see [LICENSE](LICENSE). Third-party notices are in [desktop/licenses](de
 During recording, the source-quality readout shows the codec, approximate stream bitrate, sample rate and channels reported by Chrome for the selected audio player. For example: `MP3 · ~97.9 kbps · 44.1 kHz · stereo`. The `~` bitrate may include headers/container overhead and is not an exact encoder setting. Video or multiple-audio-track resources do not receive an audio bitrate estimate. Unknown values are not inferred from the 48 kHz / 16-bit WAV output.
 
 Measurements are saved in the existing completed-track history. Older recordings without source metadata show unknown when skipped. Library scanning does not play every track to probe its quality. Stream URLs are not saved. Validation includes isolated Chrome playback of a generated 96 kbps / 44.1 kHz MP3, source-player matching, metadata changes and history preservation.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
